@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up - Lost Pet Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="signup-body">
+  <div class="signup-container">
+    <h2>Create an Account</h2>
+    <form id="signupForm">
+      <input id="firstName" type="text" placeholder="First Name" required>
+      <input id="lastName" type="text" placeholder="Last Name" required>
+      <input id="email" type="email" placeholder="Email" required>
+      <input id="password" type="password" placeholder="Password" required>
+      <input id="phone" type="tel" placeholder="Phone Number">
+      <button type="submit"> Sign Up</button>
+    </form>
+    <p>Already have an account <a href="login.html">Login</a></p>
+    <div id="message" class="message"></div>
+  </div>
+
+  <script>
+    const signupForm = document.getElementById("signupForm");
+    const message = document.getElementById("message");
+
+    signupForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      message.textContent = "";
+
+      const payload = {
+        first_name: document.getElementById("firstName").value.trim(),
+        last_name: document.getElementById("lastName").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        password: document.getElementById("password").value,
+        phone: document.getElementById("phone").value.trim()
+      };
+
+      try {
+        const res = await fetch("/signup", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json();
+        if (!res.ok) {
+          message.style.color = "red";
+          message.textContent = data.message || "Signup failed";
+          return;
+        }
+
+        message.style.color = "lightgreen";
+        message.textContent = data.message || "Account created!";
+        setTimeout(() => {
+          window.location.href = "/login.html";
+        }, 1200);
+      } catch (err) {
+        console.error(err);
+        message.style.color = "red";
+        message.textContent = "Network or server error";
+      }
+    });
+  </script>
+</body>
+</html>

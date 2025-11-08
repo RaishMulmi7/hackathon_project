@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Lost Pet Tracker – Tech + Heart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="noise"></div>
+
+    <!-- Promo bar like Tractive -->
+    <div class="promo-bar">
+        <span>30% Off All GPS Trackers · Hackathon Prototype</span>
+        <button class="promo-close" aria-label="Close promo">&times;</button>
+    </div>
+
+    <div class="page">
+        <!-- ============ HEADER ============ -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <span>🐾</span>
+                </div>
+                <div class="logo-text">
+                    <div class="logo-text-title">Lost Pet Tracker</div>
+                    <div class="logo-text-sub">Smart GPS &amp; satellite collars</div>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#flow" class="nav-link">How It Works</a>
+                <a href="#compare" class="nav-link">Why Us?</a>
+                <a href="login.html" class="nav-link nav-login">Login</a>
+            </nav>
+        </header>
+
+        <!-- ============ HERO WITH BACKGROUND VIDEO ============ -->
+        <section id="hero" class="hero">
+            <div class="hero-video-wrapper">
+                <!-- put your own video in /media and change src if needed -->
+                <video class="hero-video" src="./ben-fogle-outside-video-tablet (1).mp4" autoplay muted loop
+                    playsinline></video>
+                <div class="hero-video-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+
+                <h1 class="hero-title">
+                    Smart trackers<br />
+                    <span>For Your Pet</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <strong>Lost Pet Tracker</strong> uses GPS and satellite navigation to
+                    help people track pets with smart collars –
+                    <em>a fun mix of tech and heart.</em>
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="btn-dog">Track Your Pet</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============ FEATURES ============ -->
+        <section id="features" class="section section-features">
+            <header class="section-header">
+                <div>
+                    <h2 class="section-title">Why our tracker is different</h2>
+                    <p class="section-subtitle">
+                        Remote ON/OFF, long-range GPS + satellite support, and a design that
+                        respects both pets and the planet.
+                    </p>
+                </div>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">📡</div>
+                    <h3 class="feature-title">Space-enabled tracking</h3>
+                    <p class="feature-text">
+                        GPS plus satellite-assisted navigation keeps your pet visible even when
+                        cell coverage drops.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Remote power control</h3>
+                    <p class="feature-text">
+                        Use the app to switch high-accuracy tracking on/off from 100 km away,
+                        saving battery when your pet is home.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📲</div>
+                    <h3 class="feature-title">Live map &amp; geofences</h3>
+                    <p class="feature-text">
+                        Set safe zones, get instant alerts, and follow a live map when your pet
+                        decides to explore a little too far.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3 class="feature-title">Smart behavior alerts</h3>
+                    <p class="feature-text">
+                        Detect unusual patterns and warn you before “curious” becomes “lost”.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3 class="feature-title">Sustainable hardware</h3>
+                    <p class="feature-text">
+                        Rechargeable batteries, modular components, and materials chosen with
+                        lifecycle in mind.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3 class="feature-title">Community rescue mode</h3>
+                    <p class="feature-text">
+                        Opt in to send anonymous pings to nearby users when your pet is in Lost
+                        Mode, turning neighbours into helpers.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ HOW IT WORKS ============ -->
+        <section id="flow" class="section section-flow">
+            <header class="section-header">
+                <div>
+                    <h2 class="section-title">How it works</h2>
+                    <p class="section-subtitle">
+                        A simple three-step flow from collar to satellites to your phone.
+                    </p>
+                </div>
+            </header>
+
+            <div class="flow-grid">
+                <div class="flow-stage">
+                    <div class="flow-label">01 · Smart Collar</div>
+                    <p class="flow-title">Lightweight GPS device</p>
+                    <p class="flow-text">
+                        A waterproof, pet-friendly collar with GPS, sensors, and low-power
+                        connectivity.
+                    </p>
+                </div>
+                <div class="flow-stage">
+                    <div class="flow-label">02 · Space &amp; Network</div>
+                    <p class="flow-title">Satellites + cellular</p>
+                    <p class="flow-text">
+                        GPS and satellite navigation plus cellular links where available send
+                        positions to the cloud.
+                    </p>
+                </div>
+                <div class="flow-stage">
+                    <div class="flow-label">03 · App &amp; Control</div>
+                    <p class="flow-title">Your command center</p>
+                    <p class="flow-text">
+                        The app shows live location, alerts, and lets you switch tracking ON/OFF
+                        from anywhere.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ COMPARISON ============ -->
+        <section id="compare" class="section section-compare">
+            <header class="section-header">
+                <div>
+                    <h2 class="section-title">Typical tracker vs Lost Pet Tracker</h2>
+                    <p class="section-subtitle">
+                        Designed for real emergencies, not just casual walks around the block.
+                    </p>
+                </div>
+            </header>
+
+            <div class="compare-grid">
+                <div class="compare-card">
+                    <h3 class="compare-title">Typical GPS Pet Tracker</h3>
+                    <ul class="compare-list">
+                        <li>Relies only on 4G / LTE.</li>
+                        <li>Battery life ~2–5 days; always on.</li>
+                        <li>No remote ON/OFF control.</li>
+                        <li>Mostly optimised for dense urban areas.</li>
+                    </ul>
+                </div>
+
+                <div class="compare-card compare-card-highlight">
+                    <h3 class="compare-title">Lost Pet Tracker (Our Concept)</h3>
+                    <ul class="compare-list">
+                        <li>Hybrid GPS + BLE + satellite navigation.</li>
+                        <li>Smart power control, 7–10 day target life.</li>
+                        <li>Remote power ON/OFF from the app.</li>
+                        <li>Built for rural, disaster, and rescue scenarios.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <span>© 2025 Lost Pet Tracker · Hackathon prototype</span>
+        <span>Made with 🛰️, 🐾 &amp; ❤️</span>
+    </footer>
+</div> <!-- end of .page -->
+
+<!-- ============ GSAP SCRIPTS ============ -->
+<!-- Load GSAP core first -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<!-- Load ScrollTrigger plugin after GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- Your custom JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
